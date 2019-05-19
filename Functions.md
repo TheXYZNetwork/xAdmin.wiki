@@ -154,11 +154,17 @@ Here are the functions that are provided with xAdmin
 | Arguments | Type |
 | ---------- |------|
 | targetid | string |
-| username | string or nil |
-| adminid | string |
-| adminname | string or nil |
-| reason | string or nil |
-| banend | int |
+
+### xAdmin.Database.IsBanned
+**Desc:** Check if the provided id is banned
+
+**Arguments:**
+
+| Arguments | Type |
+| ---------- |------|
+| targetid | string |
+| callback | function or nil |
+
 
 
 

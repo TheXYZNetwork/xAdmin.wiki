@@ -150,6 +150,7 @@ By default, xAdmin comes with a handful of basic commands:
 
 ### Health
 **Desc:** Used to set the target's health
+
 **Aliases:** hp
 
 | Arguments | Type |
@@ -233,6 +234,7 @@ By default, xAdmin comes with a handful of basic commands:
 
 ### Steamid
 **Desc:** Used to get the target's SteamID64
+
 **Aliases:** sid, id
 
 | Arguments | Type |

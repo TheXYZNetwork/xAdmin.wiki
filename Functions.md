@@ -6,6 +6,7 @@ Here are the functions that are provided with xAdmin
 **Desc:** Used to register a new group
 
 **Arguments:**
+
 | Arguments | Type |
 | ---------- |------|
 | name | string |
@@ -15,11 +16,13 @@ Here are the functions that are provided with xAdmin
 **Desc:** Used to get a group's power
 
 **Arguments:**
+
 | Arguments | Type |
 | ---------- |------|
 | name | string |
 
 **Returns:**
+
 | Name | Type |
 | ---------- |------|
 | power | integer |
@@ -28,11 +31,13 @@ Here are the functions that are provided with xAdmin
 **Desc:** Used to get a table of groups that meet the provided power
 
 **Arguments:**
+
 | Arguments | Type |
 | ---------- |------|
 | power | integer |
 
 **Returns:**
+
 | Name | Type |
 | ---------- |------|
 | groups | table |
@@ -44,6 +49,7 @@ Here are the functions that are provided with xAdmin
 **Desc:** Used to register a new command
 
 **Arguments:**
+
 | Arguments | Type |
 | ---------- |------|
 | command | string |
@@ -55,11 +61,13 @@ Here are the functions that are provided with xAdmin
 **Desc:** Used to check if the provided string is the name of a command
 
 **Arguments:**
+
 | Arguments | Type |
 | ---------- |------|
 | command | string |
 
 **Returns:**
+
 | Name | Type |
 | ---------- |------|
 | iscommand | boolean |
@@ -71,12 +79,14 @@ Here are the functions that are provided with xAdmin
 **Desc:** Used to get a user from a provided string
 
 **Arguments:**
+
 | Arguments | Type |
 | ---------- |------|
 | string | string |
 | admin | player |
 
 **Returns:**
+
 | Name | Type |
 | ---------- |------|
 | target | player or nil |
@@ -85,12 +95,14 @@ Here are the functions that are provided with xAdmin
 **Desc:** Used to get an SteamID64 from a provided string
 
 **Arguments:**
+
 | Arguments | Type |
 | ---------- |------|
 | string | string |
 | admin | player |
 
 **Returns:**
+
 | Name | Type |
 | ---------- |------|
 | target_id | string or nil |
@@ -100,6 +112,7 @@ Here are the functions that are provided with xAdmin
 **Desc:** Used to update a target's usergroup in the database (Does not automatically update their realtime rank if they're currently online)
 
 **Arguments:**
+
 | Arguments | Type |
 | ---------- |------|
 | targetid | string |
@@ -109,6 +122,7 @@ Here are the functions that are provided with xAdmin
 **Desc:** Used to get a target's group straight from the database
 
 **Arguments:**
+
 | Arguments | Type |
 | ---------- |------|
 | targetid | string |
@@ -122,6 +136,7 @@ Here are the functions that are provided with xAdmin
 **Desc:** Adds an active ban to the databases (This will not kick the user if they are currently in-game). When providing the ``banend``, it should be how many seconds they are banned for.
 
 **Arguments:**
+
 | Arguments | Type |
 | ---------- |------|
 | targetid | string |
@@ -135,6 +150,7 @@ Here are the functions that are provided with xAdmin
 **Desc:** End an active ban
 
 **Arguments:**
+
 | Arguments | Type |
 | ---------- |------|
 | targetid | string |
@@ -152,11 +168,13 @@ Here are the functions that are provided with xAdmin
 **Desc:** Used to format a table of words into arguments
 
 **Arguments:**
+
 | Arguments | Type |
 | ---------- |------|
 | words | table |
 
 **Returns:**
+
 | Name | Type |
 | ---------- |------|
 | words | table |
@@ -165,6 +183,7 @@ Here are the functions that are provided with xAdmin
 **Desc:** Used to send a chat message
 
 **Arguments:**
+
 | Arguments | Type |
 | ---------- |------|
 | args | table |

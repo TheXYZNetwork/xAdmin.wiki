@@ -108,6 +108,115 @@ By default, xAdmin comes with a handful of basic commands:
 | target | ply |
 
 
+## Teleport
+
+### Bring
+**Desc:** Used to bring the target
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |
+
+### Return
+**Desc:** Used to return the target
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |
+
+### Goto
+**Desc:** Used to goto the target
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |
+
+### Revtp
+**Desc:** Revives and brings the target
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |
+
+
+## Util
+
+### Noclip
+**Desc:** Used to initiate noclip
+
+| Arguments | Type | Optional |
+| ---------- |------|------|
+| target | ply | Yes |
+
+### Health
+**Desc:** Used to set the target's health
+**Aliases:** hp
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |
+| amount | integer |
+
+### Armor
+**Desc:** Used to set the target's armor
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |
+| amount | integer |
+
+### God
+**Desc:** Used to god the target
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |
+
+### Ungod
+**Desc:** Used to ungod the target
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |
+
+### Slay
+**Desc:** Used to kill the target
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |
+
+### Revive
+**Desc:** Used to revive the target
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |
+
+### Respawn
+**Desc:** Used to force respawn the target
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |
+
+### Strip
+**Desc:** Used to strip the target
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |
+
+### Give
+**Desc:** Used to give the target a weapon
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |
+| weapon | string |
+
+
+
 ## Misc
 
 ### Cleardecals

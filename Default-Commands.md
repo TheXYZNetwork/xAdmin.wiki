@@ -8,3 +8,10 @@ By default, xAdmin comes with a handful of basic commands:
 | Arguments | Type |
 | ---------- |------|
 | target | ply |
+
+### Unmute
+**Desc:** Used to chat unmute the target
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |

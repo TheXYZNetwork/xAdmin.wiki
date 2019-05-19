@@ -4,6 +4,7 @@ By default, xAdmin comes with a handful of basic commands:
 
 ### Mute
 **Desc:** Used to chat mute the target
-| Arguments | Type | 
-|-----------|------|
-| target    | ply  |
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |

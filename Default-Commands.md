@@ -50,6 +50,13 @@ By default, xAdmin comes with a handful of basic commands:
 | time | string/integer |
 | reason | string |
 
+### Unban
+**Desc:** Unban the provided id
+
+| Arguments | Type |
+| ---------- |------|
+| targetid | string |
+
 
 ## Fun
 

@@ -16,4 +16,5 @@ If you wish the change the power needed by commands, go to ``xadmin/commands``. 
 - The description - ``Mute a user``
 - The power level - ``50``
 - The action - ``A function``
+
 If you wish to change the command needed to run this, change "Mute". If you wish to change the description, change "Mute a user". If you wish to change the power level needed to run the command, change ``50``. If you wish to change how the command works (Lua knowledge needed), edit the function. You can find more advance documentation inside this wiki.

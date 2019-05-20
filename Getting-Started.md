@@ -10,3 +10,10 @@ Next, go to ``xadmin/core/sv_db.lua`` and set up your database credentials. If y
 
 ## Configuration
 Now, go to ``xadmin/_config/sh_config.lua``. This is the basic configuration provided by xAdmin. Here you can create ranks, set the default rank, define power levels and even change the ban message.
+
+If you wish the change the power needed by commands, go to ``xadmin/commands``. In here is all the files containing commands. Open the file holding the command you want to edit. In this example, we will edit ``mute``. Find the ``mute`` function. You will see a function with 4 arguments. An example being: ``xAdmin.Core.RegisterCommand("mute", "Mute a user", 50, function(admin, args)`` This functions 4 arguments are as follows:
+- The command - ``mute``
+- The description - ``Mute a user``
+- The power level - ``50``
+- The action - ``A function``
+If you wish to change the command needed to run this, change "Mute". If you wish to change the description, change "Mute a user". If you wish to change the power level needed to run the command, change ``50``. If you wish to change how the command works (Lua knowledge needed), edit the function. You can find more advance documentation inside this wiki.

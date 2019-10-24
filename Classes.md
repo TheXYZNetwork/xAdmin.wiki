@@ -64,3 +64,12 @@ Several default Garry's Mod classes have been overridden to allow for as much de
 | Name | Type |
 | ---------- |------|
 | haspower | boolean |
+
+### :SetUserGroup
+**Desc:** Used to set an online user's active rank
+
+**Arguments:**
+
+| Argument | Type |
+| ---------- |------|
+| group | string |

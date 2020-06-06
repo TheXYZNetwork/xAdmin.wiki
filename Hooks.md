@@ -12,7 +12,7 @@ These are all the hooks included:
 
 | Arguments | Type |
 | ---------- |------|
-| adminID | string |
+| targetID | string |
 | rank | string |
 
 ## Blockers

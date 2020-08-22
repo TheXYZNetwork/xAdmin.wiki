@@ -15,6 +15,33 @@ These are all the hooks included:
 | targetID | string |
 | rank | string |
 
+### xAdminPlayerKicked
+**Desc:** Called when a user is kicked with the !kick command
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply |
+| admin | ply |
+| reason | string |
+
+### xAdminPlayerBanned
+**Desc:** Called when a user is banned with the !ban command
+
+| Arguments | Type |
+| ---------- |------|
+| target | ply or string |
+| admin | ply |
+| reason | string |
+| time | int |
+
+### xAdminPlayerUnBanned
+**Desc:** Called when a user is unbanned with the !unban command
+
+| Arguments | Type |
+| ---------- |------|
+| target | string |
+| admin | ply |
+
 ## Blockers
 
 ### xAdminCanRunCommand

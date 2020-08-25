@@ -33,7 +33,7 @@ These are all the hooks included:
 | admin | ply |
 | reason | string |
 | time | int |
-| archiveEntry | table |
+| archiveEntryId | int |
 
 ### xAdminPlayerUnBanned
 **Desc:** Called when a user is unbanned with the !unban command

@@ -54,3 +54,11 @@ These are all the hooks included:
 | command | string |
 | args | table |
 | isConCommand | bool |
+
+### xAdminCanUnBan
+**Desc:** Used to block an unban. Return false, "string" to block
+
+| Arguments | Type |
+| ---------- |------|
+| admin | ply |
+| target | string |
